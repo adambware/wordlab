@@ -1,0 +1,1 @@
+{"_comment":"LLM call metrics - one JSON object per line","_schema":"timestamp,workflow,issue_number,model,tokens_in,tokens_out,latency_ms,cost_usd"}
